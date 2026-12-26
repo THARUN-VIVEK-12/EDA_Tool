@@ -1,0 +1,6 @@
+Reading layout.gds ..
+    0.0s DRC section
+    0.0s BEOL section
+    0.6s OFFGRID-ANGLES section
+    0.6s Writing report database: drc.lyrdb ..
+    0.6s Total violations: 0

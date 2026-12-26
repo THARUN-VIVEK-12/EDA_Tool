@@ -1,0 +1,135 @@
+Startpoint: _40_ (rising edge-triggered flip-flop clocked by core)
+Endpoint: count[0] (output port clocked by core)
+Path Group: core
+Path Type: max
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core (rise edge)
+                   0.24    0.24   clock network delay (propagated)
+           0.05    0.00    0.24 ^ _40_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.02    0.20    0.41    0.66 ^ _40_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                  count[0] (net)
+           0.20    0.00    0.66 ^ count[0] (out)
+                           0.66   data arrival time
+
+                  10.00   10.00   clock core (rise edge)
+                   0.00   10.00   clock network delay (propagated)
+                   0.00   10.00   clock reconvergence pessimism
+                  -1.00    9.00   output external delay
+                           9.00   data required time
+-----------------------------------------------------------------------
+                           9.00   data required time
+                          -0.66   data arrival time
+-----------------------------------------------------------------------
+                           8.34   slack (MET)
+
+
+Startpoint: _46_ (rising edge-triggered flip-flop clocked by core)
+Endpoint: count[6] (output port clocked by core)
+Path Group: core
+Path Type: max
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core (rise edge)
+                   0.25    0.25   clock network delay (propagated)
+           0.05    0.00    0.25 ^ _46_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.02    0.15    0.38    0.63 ^ _46_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                  count[6] (net)
+           0.15    0.00    0.63 ^ count[6] (out)
+                           0.63   data arrival time
+
+                  10.00   10.00   clock core (rise edge)
+                   0.00   10.00   clock network delay (propagated)
+                   0.00   10.00   clock reconvergence pessimism
+                  -1.00    9.00   output external delay
+                           9.00   data required time
+-----------------------------------------------------------------------
+                           9.00   data required time
+                          -0.63   data arrival time
+-----------------------------------------------------------------------
+                           8.37   slack (MET)
+
+
+Startpoint: _41_ (rising edge-triggered flip-flop clocked by core)
+Endpoint: count[1] (output port clocked by core)
+Path Group: core
+Path Type: max
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core (rise edge)
+                   0.24    0.24   clock network delay (propagated)
+           0.05    0.00    0.24 ^ _41_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.02    0.16    0.39    0.63 ^ _41_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                  count[1] (net)
+           0.16    0.00    0.63 ^ count[1] (out)
+                           0.63   data arrival time
+
+                  10.00   10.00   clock core (rise edge)
+                   0.00   10.00   clock network delay (propagated)
+                   0.00   10.00   clock reconvergence pessimism
+                  -1.00    9.00   output external delay
+                           9.00   data required time
+-----------------------------------------------------------------------
+                           9.00   data required time
+                          -0.63   data arrival time
+-----------------------------------------------------------------------
+                           8.37   slack (MET)
+
+
+Startpoint: _42_ (rising edge-triggered flip-flop clocked by core)
+Endpoint: count[2] (output port clocked by core)
+Path Group: core
+Path Type: max
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core (rise edge)
+                   0.24    0.24   clock network delay (propagated)
+           0.05    0.00    0.24 ^ _42_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.01    0.11    0.35    0.59 ^ _42_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                  count[2] (net)
+           0.11    0.00    0.60 ^ count[2] (out)
+                           0.60   data arrival time
+
+                  10.00   10.00   clock core (rise edge)
+                   0.00   10.00   clock network delay (propagated)
+                   0.00   10.00   clock reconvergence pessimism
+                  -1.00    9.00   output external delay
+                           9.00   data required time
+-----------------------------------------------------------------------
+                           9.00   data required time
+                          -0.60   data arrival time
+-----------------------------------------------------------------------
+                           8.40   slack (MET)
+
+
+Startpoint: _44_ (rising edge-triggered flip-flop clocked by core)
+Endpoint: count[4] (output port clocked by core)
+Path Group: core
+Path Type: max
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core (rise edge)
+                   0.24    0.24   clock network delay (propagated)
+           0.05    0.00    0.24 ^ _44_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.01    0.10    0.35    0.59 ^ _44_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                  count[4] (net)
+           0.10    0.00    0.59 ^ count[4] (out)
+                           0.59   data arrival time
+
+                  10.00   10.00   clock core (rise edge)
+                   0.00   10.00   clock network delay (propagated)
+                   0.00   10.00   clock reconvergence pessimism
+                  -1.00    9.00   output external delay
+                           9.00   data required time
+-----------------------------------------------------------------------
+                           9.00   data required time
+                          -0.59   data arrival time
+-----------------------------------------------------------------------
+                           8.41   slack (MET)
+
+
