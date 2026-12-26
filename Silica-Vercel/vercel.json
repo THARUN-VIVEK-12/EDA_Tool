@@ -7,27 +7,9 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-caD2Lf5UivIjtMmba6Yk8wR2ZdN4lL5CDeLJu5kVLvg=' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-opNPsPpJ45iJmFoa9bGfqCAmdAjDTV0/sN9HpELCsvU=' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'"
         }
       ]
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/sample/lvs.log",
-      "destination": "/sample/lvs.log.txt"
-    },
-    {
-      "source": "/sample/drc.log",
-      "destination": "/sample/drc.log.txt"
-    },
-    {
-      "source": "/sample/synthesis.log",
-      "destination": "/sample/synthesis.log.txt"
-    }
   ]
 }
-
-
-
-
